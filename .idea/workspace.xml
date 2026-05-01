@@ -4,52 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agrismart_dashboard.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/clean/crop_clean.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/clean/meteo_clean.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/clean/soil_clean.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/features/model_dataset.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/merged/merged_dataset.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/models/irrigation_dl_mlp.pth" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/models/irrigation_model_xgb.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/models/scaler.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/raw/crop_raw.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/raw/meteo_raw_full.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/raw/soil_raw.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/best_irrigation_model.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/irrigation_model_gradientboosting.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/irrigation_model_lightgbm.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/irrigation_model_randomforest.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/irrigation_model_ridge.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/irrigation_model_xgboost.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/scaler.pkl" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/feature_importance.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/model_comparison_20260419_0113.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/model_comparison_anti_overfit_20260419_0128.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/model_comparison_anti_overfit_20260419_1658.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/clean.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/collect.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/dl_model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/merge.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/train_and_evaluate_models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/train_dl_mlp.py" afterDir="false" />
-    </list>
+    <list default="true" id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
