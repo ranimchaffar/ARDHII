@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriSmart — Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+:root {
+  --g0:#040f09;--g1:#0a2318;--g2:#0f3524;--g3:#1a5c3a;--g4:#2ecc8a;--g5:#7eedc0;
+  --sand:#f4efe6;--sand2:#ede6d8;--amber:#e8a020;--red:#c93535;--red-lt:#fde8e8;
+  --ink:#0d1a10;--muted:#6a8a72;--border:rgba(10,61,46,0.10);--border2:rgba(10,61,46,0.18);
+  --surface:#ffffff;--radius:16px;--radius-sm:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Syne',sans-serif;background:var(--sand);color:var(--ink);min-height:100vh;}
+
+.topbar{background:var(--g0);padding:0 2rem;height:56px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,0.05);}
+.logo-mark{width:32px;height:32px;background:var(--g4);border-radius:8px;display:flex;align-items:center;justify-content:center;}
+.logo-mark svg{width:17px;height:17px;fill:var(--g0);}
+.topbar-name{font-size:15px;font-weight:800;color:#fff;}
+.topbar-sub{font-size:11px;color:rgba(255,255,255,0.4);font-family:'Space Mono',monospace;}
+.topbar-right{margin-left:auto;display:flex;align-items:center;gap:10px;}
+.status-pill{display:flex;align-items:center;gap:6px;font-size:11px;font-family:'Space Mono',monospace;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.10);border-radius:20px;padding:5px 13px;color:rgba(255,255,255,0.55);}
+.status-dot{width:7px;height:7px;border-radius:50%;background:#555;transition:background 0.3s;}
+.status-dot.ready{background:var(--g4);box-shadow:0 0 7px var(--g4);}
+.status-dot.loading{background:var(--amber);animation:pulse 1s infinite;}
+.status-dot.error{background:var(--red);}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.url-banner{background:var(--g1);border-bottom:1px solid rgba(255,255,255,0.06);padding:9px 2rem;display:flex;align-items:center;gap:10px;}
+.url-banner label{font-size:11px;color:rgba(255,255,255,0.5);font-family:'Space Mono',monospace;white-space:nowrap;}
+.url-banner input{flex:1;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:8px;padding:6px 12px;font-family:'Space Mono',monospace;font-size:12px;color:rgba(255,255,255,0.8);outline:none;}
+.url-banner input:focus{border-color:var(--g4);}
+.url-save{padding:6px 14px;font-size:12px;font-family:'Space Mono',monospace;background:var(--g4);color:var(--g0);border:none;border-radius:8px;cursor:pointer;font-weight:700;white-space:nowrap;}
+.health-btn{padding:6px 12px;font-size:12px;font-family:'Space Mono',monospace;background:transparent;color:rgba(255,255,255,0.5);border:1px solid rgba(255,255,255,0.15);border-radius:8px;cursor:pointer;white-space:nowrap;}
+.health-btn:hover{border-color:var(--g4);color:var(--g5);}
+.url-note{font-size:11px;color:rgba(255,255,255,0.3);font-family:'Space Mono',monospace;}
+
+.wrap{max-width:1160px;margin:0 auto;padding:1.5rem;}
+
+/* PRESET CASES */
+.presets-bar{display:flex;gap:8px;margin-bottom:1.2rem;flex-wrap:wrap;align-items:center;}
+.presets-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.09em;color:var(--muted);margin-right:4px;}
+.preset-btn{padding:6px 14px;font-size:12px;font-family:'Space Mono',monospace;font-weight:700;border:1.5px solid;border-radius:20px;cursor:pointer;transition:all 0.15s;background:transparent;}
+.preset-btn.irrigate{border-color:var(--red);color:var(--red);}
+.preset-btn.irrigate:hover{background:var(--red);color:#fff;}
+.preset-btn.no-irr{border-color:var(--g3);color:var(--g3);}
+.preset-btn.no-irr:hover{background:var(--g3);color:#fff;}
+
+/* METRICS */
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:1.2rem;}
+.metric{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.1rem;position:relative;overflow:hidden;}
+.metric::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--g4);border-radius:2px 2px 0 0;}
+.metric.warn::after{background:var(--amber);}
+.metric.danger::after{background:var(--red);}
+.metric-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;}
+.metric-value{font-size:26px;font-weight:800;color:var(--ink);line-height:1;font-variant-numeric:tabular-nums;}
+.metric-unit{font-size:10px;color:var(--muted);margin-top:3px;font-family:'Space Mono',monospace;}
+
+/* MAIN GRID */
+.main-grid{display:grid;grid-template-columns:330px 1fr;gap:14px;margin-bottom:1.2rem;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.3rem;}
+.card-title{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.10em;color:var(--muted);margin-bottom:1rem;display:flex;align-items:center;gap:8px;}
+.card-title::after{content:'';flex:1;height:1px;background:var(--border);}
+
+.form-row{margin-bottom:10px;}
+.form-row label{display:block;font-size:11px;color:var(--muted);margin-bottom:4px;}
+.form-row input,.form-row select{width:100%;padding:7px 10px;font-size:13px;font-family:'Space Mono',monospace;border:1px solid var(--border2);border-radius:var(--radius-sm);background:var(--sand);color:var(--ink);outline:none;transition:border 0.15s;}
+.form-row input:focus,.form-row select:focus{border-color:var(--g3);background:#fff;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+
+.consensus-badge-form{display:none;margin-bottom:10px;padding:9px 12px;border-radius:var(--radius-sm);font-size:12px;font-family:'Space Mono',monospace;font-weight:700;border-left:3px solid transparent;}
+.consensus-badge-form.show{display:block;}
+.consensus-badge-form.irrigate{background:#fde8e8;border-color:var(--red);color:#7a1a1a;}
+.consensus-badge-form.no-irrigate{background:#eaf5f0;border-color:var(--g3);color:#0f4a2a;}
+
+.btn-run{width:100%;padding:12px;font-family:'Syne',sans-serif;font-size:14px;font-weight:800;letter-spacing:0.04em;background:var(--g1);color:#fff;border:none;border-radius:var(--radius-sm);cursor:pointer;transition:background 0.15s,transform 0.1s;margin-top:8px;display:flex;align-items:center;justify-content:center;gap:8px;}
+.btn-run:hover{background:var(--g2);}
+.btn-run:active{transform:scale(0.98);}
+.btn-run:disabled{background:#bbb;cursor:not-allowed;transform:none;}
+
+/* RIGHT PANEL */
+.right-panel{display:flex;flex-direction:column;gap:12px;}
+
+/* ML META BAR */
+.ml-bar{background:var(--g0);border-radius:var(--radius);padding:1rem 1.3rem;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.ml-item{display:flex;flex-direction:column;gap:2px;}
+.ml-lbl{font-size:9px;color:rgba(255,255,255,0.35);font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:0.08em;}
+.ml-val{font-size:17px;font-weight:800;color:var(--g5);font-family:'Space Mono',monospace;}
+.ml-sep{width:1px;height:30px;background:rgba(255,255,255,0.08);}
+.cons-badge-wrap{margin-left:auto;}
+.cbadge{font-size:11px;font-weight:800;padding:5px 14px;border-radius:20px;font-family:'Space Mono',monospace;}
+.cbadge-green{background:var(--g4);color:var(--g0);}
+.cbadge-red{background:var(--red);color:#fff;}
+.cbadge-amber{background:var(--amber);color:#fff;}
+.cbadge-urgent{background:#7a1a1a;color:#ffcccc;}
+
+/* DECISION BOX */
+.decision-box{background:var(--g0);border-radius:var(--radius);padding:1.3rem 1.4rem;min-height:140px;display:flex;flex-direction:column;gap:10px;}
+.dec-placeholder{color:rgba(255,255,255,0.28);font-size:12px;font-style:italic;line-height:1.7;}
+.dec-header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.dbadge{font-size:10px;font-weight:800;padding:3px 11px;border-radius:20px;font-family:'Space Mono',monospace;}
+.dbadge-green{background:var(--g4);color:var(--g0);}
+.dbadge-red{background:var(--red);color:#fff;}
+.dbadge-amber{background:var(--amber);color:#fff;}
+.dbadge-urgent{background:#7a1a1a;color:#ffcccc;}
+.dec-text{font-size:16px;line-height:1.75;color:rgba(255,255,255,0.92);font-weight:500;flex:1;}
+.dec-meta{font-size:10px;color:rgba(255,255,255,0.25);font-family:'Space Mono',monospace;}
+.loader-wrap{display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:1;}
+.loader-wrap.active{display:flex;}
+.loader-ring{width:30px;height:30px;border:2px solid rgba(255,255,255,0.1);border-top-color:var(--g4);border-radius:50%;animation:spin 0.8s linear infinite;}
+.loader-step{font-size:11px;font-family:'Space Mono',monospace;color:rgba(255,255,255,0.3);}
+.loader-step.act{color:var(--g5);}
+
+/* BARS */
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:9px;}
+.bar-label{width:78px;font-size:11px;color:var(--muted);flex-shrink:0;}
+.bar-track{flex:1;height:7px;background:var(--sand2);border-radius:4px;overflow:hidden;}
+.bar-fill{height:100%;border-radius:4px;transition:width 0.5s cubic-bezier(.4,0,.2,1);}
+.bar-val{width:52px;text-align:right;font-size:11px;font-weight:700;font-family:'Space Mono',monospace;}
+
+/* BOTTOM */
+.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.history-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:12px;}
+.history-row:last-child{border-bottom:none;}
+.hdot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+.hdot-green{background:var(--g4);}
+.hdot-red{background:var(--red);}
+.hstation{font-weight:700;width:88px;flex-shrink:0;font-size:11px;}
+.hpreview{flex:1;color:var(--muted);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.htime{font-size:10px;color:var(--muted);font-family:'Space Mono',monospace;flex-shrink:0;}
+.chart-wrap{height:185px;margin-top:6px;}
+.chart-legend{display:flex;gap:12px;margin-bottom:6px;}
+.chart-legend span{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--muted);}
+.legend-sq{width:8px;height:8px;border-radius:2px;}
+.empty{color:var(--muted);font-size:12px;font-style:italic;padding:8px 0;}
+
+/* ERROR */
+.error-box{background:#1a0505;border:1px solid #5a1010;border-radius:var(--radius);padding:1.1rem 1.3rem;}
+.error-title{font-size:11px;font-weight:700;color:#ff8080;font-family:'Space Mono',monospace;margin-bottom:6px;}
+.error-msg{font-size:12px;color:rgba(255,150,150,0.7);line-height:1.6;font-family:'Space Mono',monospace;}
+
+@media(max-width:800px){.main-grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(3,1fr)}.bottom-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 5.5-8 5.5V7l-5 1z"/></svg></div>
+  <div>
+    <div class="topbar-name">AgriSmart</div>
+    <div class="topbar-sub">Agent Irrigation · Groq LLaMA 70B · Tounsi</div>
+  </div>
+  <div class="topbar-right">
+    <div class="status-pill">
+      <div class="status-dot" id="statusDot"></div>
+      <span id="statusText">En attente</span>
+    </div>
+  </div>
+</div>
+
+<div class="url-banner">
+  <label>API URL</label>
+  <input type="text" id="apiUrlInput" value="http://localhost:8000">
+  <button class="url-save" onclick="saveUrl()">Enregistrer</button>
+  <button class="health-btn" onclick="checkHealth()">⚡ Health check</button>
+  <span class="url-note" id="urlNote">Non vérifié</span>
+</div>
+
+<div class="wrap">
+
+  <!-- PRESET CASES -->
+  <div class="presets-bar">
+    <span class="presets-label">Cas de test :</span>
+    <!-- IRRIGUER -->
+    <button class="preset-btn irrigate" onclick="loadPreset('critical_summer')">🔴 Été critique (Sfax)</button>
+    <button class="preset-btn irrigate" onclick="loadPreset('dry_kairouan')">🔴 Kairouan sec</button>
+    <button class="preset-btn irrigate" onclick="loadPreset('moderate_gafsa')">🟠 Gafsa modéré</button>
+    <!-- PAS BESOIN -->
+    <button class="preset-btn no-irr" onclick="loadPreset('rain_bizerte')">🟢 Pluie Bizerte</button>
+    <button class="preset-btn no-irr" onclick="loadPreset('rain_ain_drahem')">🟢 Ain Drahem pluvieux</button>
+    <button class="preset-btn no-irr" onclick="loadPreset('mild_tunis')">🟢 Tunis équilibré</button>
+  </div>
+
+  <!-- METRICS -->
+  <div class="metrics">
+    <div class="metric" id="mc-temp"><div class="metric-label">Température</div><div class="metric-value" id="m-temp">—</div><div class="metric-unit">°C</div></div>
+    <div class="metric" id="mc-precip"><div class="metric-label">Précip. 7j</div><div class="metric-value" id="m-precip">—</div><div class="metric-unit">mm</div></div>
+    <div class="metric" id="mc-deficit"><div class="metric-label">Déficit hydrique</div><div class="metric-value" id="m-deficit">—</div><div class="metric-unit">mm · 7j</div></div>
+    <div class="metric" id="mc-hum"><div class="metric-label">Humidité</div><div class="metric-value" id="m-humidity">—</div><div class="metric-unit">%</div></div>
+    <div class="metric" id="mc-ml"><div class="metric-label">ML Prob</div><div class="metric-value" id="m-mlprob">—</div><div class="metric-unit">vrai ML</div></div>
+  </div>
+
+  <!-- MAIN GRID -->
+  <div class="main-grid">
+    <div class="card">
+      <div class="card-title">Paramètres de la station</div>
+      <div class="form-row"><label>Station</label>
+        <select id="inp-station">
+          <option>Ain_Drahem</option><option>Tunis</option><option>Sfax</option>
+          <option>Sousse</option><option>Kairouan</option><option>Bizerte</option>
+          <option>Gabès</option><option>Gafsa</option>
+        </select>
+      </div>
+      <div class="two-col">
+        <div class="form-row"><label>Température (°C)</label><input type="number" id="inp-temp" value="28.5" step="0.1"></div>
+        <div class="form-row"><label>Humidité (%)</label><input type="number" id="inp-hum" value="38" min="0" max="100"></div>
+      </div>
+      <div class="two-col">
+        <div class="form-row"><label>Précip. 7j (mm)</label><input type="number" id="inp-precip" value="1.2" step="0.1"></div>
+        <div class="form-row"><label>ET0 7j (mm)</label><input type="number" id="inp-et0" value="32.0" step="0.1"></div>
+      </div>
+      <div class="two-col">
+        <div class="form-row"><label>AWC sol (0–1)</label><input type="number" id="inp-awc" value="0.18" step="0.01" min="0" max="1"></div>
+        <div class="form-row"><label>Déficit 7j (mm)</label><input type="number" id="inp-deficit" value="25.0" step="0.1"></div>
+      </div>
+      <div class="two-col">
+        <div class="form-row"><label>Kc (coeff. cultural)</label><input type="number" id="inp-kc" value="0.75" step="0.01"></div>
+        <div class="form-row"><label>Radiation (MJ/m²)</label><input type="number" id="inp-rad" value="18.5" step="0.1"></div>
+      </div>
+      <div class="consensus-badge-form" id="consBadgeForm"></div>
+      <button class="btn-run" id="btnRun" onclick="runAgent()">
+        <svg width="14" height="14" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        Lancer l'agent
+      </button>
+    </div>
+
+    <div class="right-panel">
+      <!-- ML META BAR -->
+      <div class="ml-bar">
+        <div class="ml-item"><div class="ml-lbl">ML Prob (vrai)</div><div class="ml-val" id="meta-prob">—</div></div>
+        <div class="ml-sep"></div>
+        <div class="ml-item"><div class="ml-lbl">Déficit</div><div class="ml-val" id="meta-deficit">—</div></div>
+        <div class="ml-sep"></div>
+        <div class="ml-item"><div class="ml-lbl">AWC</div><div class="ml-val" id="meta-awc">—</div></div>
+        <div class="ml-sep"></div>
+        <div class="ml-item"><div class="ml-lbl">Précip</div><div class="ml-val" id="meta-precip">—</div></div>
+        <div class="ml-sep"></div>
+        <div class="ml-item"><div class="ml-lbl">Urgence</div><div class="ml-val" id="meta-urgency">—</div></div>
+        <div class="cons-badge-wrap">
+          <span class="cbadge cbadge-green" id="metaCons">EN ATTENTE</span>
+        </div>
+      </div>
+
+      <!-- DECISION BOX -->
+      <div class="decision-box" id="decisionBox">
+        <div class="dec-placeholder" id="decPlaceholder">
+          Sélectionne un cas de test ou entre tes valeurs, puis lance l'agent.<br><br>
+          6 cas prêts : 3 situations où il faut arroser, 3 où il y a assez de pluie.
+        </div>
+        <div class="loader-wrap" id="loaderWrap">
+          <div class="loader-ring"></div>
+          <div style="display:flex;flex-direction:column;gap:4px;align-items:center;">
+            <div class="loader-step" id="ls1">Prédiction ML en cours...</div>
+            <div class="loader-step" id="ls2">Calcul consensus hydrique...</div>
+            <div class="loader-step act" id="ls3">Génération réponse Tounsi...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BARS -->
+      <div class="card">
+        <div class="card-title">Indicateurs sol</div>
+        <div class="bar-row"><span class="bar-label">Humidité</span><div class="bar-track"><div class="bar-fill" id="bar-hum" style="width:38%;background:var(--g4)"></div></div><span class="bar-val" id="bv-hum">38%</span></div>
+        <div class="bar-row"><span class="bar-label">AWC sol</span><div class="bar-track"><div class="bar-fill" id="bar-awc" style="width:18%;background:var(--amber)"></div></div><span class="bar-val" id="bv-awc">0.18</span></div>
+        <div class="bar-row"><span class="bar-label">Déficit</span><div class="bar-track"><div class="bar-fill" id="bar-def" style="width:62%;background:var(--red)"></div></div><span class="bar-val" id="bv-def">25.0</span></div>
+        <div class="bar-row"><span class="bar-label">Précip.</span><div class="bar-track"><div class="bar-fill" id="bar-prec" style="width:4%;background:var(--g3)"></div></div><span class="bar-val" id="bv-prec">1.2mm</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom-grid">
+    <div class="card">
+      <div class="card-title">Historique des décisions</div>
+      <div id="historyList"><div class="empty">Aucune décision pour l'instant.</div></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Déficit vs Précipitations</div>
+      <div class="chart-legend">
+        <span><span class="legend-sq" style="background:#c93535"></span>Déficit (mm)</span>
+        <span><span class="legend-sq" style="background:#2ecc8a"></span>Précip. 7j (mm)</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chartDeficit"></canvas></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// ─────────────────────────────────────────────
+// PRESET CASES
+// ─────────────────────────────────────────────
+const PRESETS = {
+  // ── IRRIGUER
+  critical_summer: {
+    station:'Sfax', temperature_mean:38, humidity:22,
+    precip_7d:0, ET0_7d:42, available_water_capacity:0.14,
+    cum_water_deficit_7d:32, Kc:0.80, radiation:24,
+    label:'Été critique · Sfax', irrigate:true
+  },
+  dry_kairouan: {
+    station:'Kairouan', temperature_mean:33, humidity:30,
+    precip_7d:0.5, ET0_7d:35, available_water_capacity:0.19,
+    cum_water_deficit_7d:22, Kc:0.75, radiation:20,
+    label:'Kairouan sec', irrigate:true
+  },
+  moderate_gafsa: {
+    station:'Gafsa', temperature_mean:29, humidity:35,
+    precip_7d:3, ET0_7d:30, available_water_capacity:0.28,
+    cum_water_deficit_7d:15, Kc:0.70, radiation:17,
+    label:'Gafsa modéré', irrigate:true
+  },
+  // ── PAS BESOIN
+  rain_bizerte: {
+    station:'Bizerte', temperature_mean:17, humidity:82,
+    precip_7d:38, ET0_7d:9, available_water_capacity:0.72,
+    cum_water_deficit_7d:0, Kc:0.60, radiation:5,
+    label:'Pluie · Bizerte', irrigate:false
+  },
+  rain_ain_drahem: {
+    station:'Ain_Drahem', temperature_mean:14, humidity:88,
+    precip_7d:55, ET0_7d:7, available_water_capacity:0.80,
+    cum_water_deficit_7d:0, Kc:0.65, radiation:4,
+    label:'Ain Drahem pluvieux', irrigate:false
+  },
+  mild_tunis: {
+    station:'Tunis', temperature_mean:20, humidity:68,
+    precip_7d:22, ET0_7d:14, available_water_capacity:0.48,
+    cum_water_deficit_7d:2, Kc:0.70, radiation:9,
+    label:'Tunis équilibré', irrigate:false
+  },
+};
+
+function loadPreset(key) {
+  const p = PRESETS[key];
+  if (!p) return;
+  document.getElementById('inp-station').value = p.station;
+  document.getElementById('inp-temp').value    = p.temperature_mean;
+  document.getElementById('inp-hum').value     = p.humidity;
+  document.getElementById('inp-precip').value  = p.precip_7d;
+  document.getElementById('inp-et0').value     = p.ET0_7d;
+  document.getElementById('inp-awc').value     = p.available_water_capacity;
+  document.getElementById('inp-deficit').value = p.cum_water_deficit_7d;
+  document.getElementById('inp-kc').value      = p.Kc;
+  document.getElementById('inp-rad').value     = p.radiation;
+  updateBars();
+}
+
+// ─────────────────────────────────────────────
+// STATE
+// ─────────────────────────────────────────────
+let apiUrl = localStorage.getItem('agrismart_url') || 'http://localhost:8000';
+let historyData = [], chartPoints = [], chart;
+document.getElementById('apiUrlInput').value = apiUrl;
+
+function saveUrl() {
+  apiUrl = document.getElementById('apiUrlInput').value.trim().replace(/\/$/,'');
+  localStorage.setItem('agrismart_url', apiUrl);
+  document.getElementById('urlNote').textContent = 'URL enregistrée ✓';
+  document.getElementById('urlNote').style.color = '#2ecc8a';
+}
+
+async function checkHealth() {
+  const note = document.getElementById('urlNote');
+  note.textContent = 'Vérification...'; note.style.color = '#e8a020';
+  try {
+    const r = await fetch(apiUrl + '/health', {signal: AbortSignal.timeout(5000)});
+    const d = await r.json();
+    const ml = d.model_loaded ? '✓ ML chargé' : '⚠ ML absent';
+    note.textContent = `✓ Backend actif — ${ml}`;
+    note.style.color = '#2ecc8a';
+    setStatus('ready', 'Backend connecté');
+  } catch(e) {
+    note.textContent = '✗ Backend hors ligne';
+    note.style.color = '#c93535';
+    setStatus('error', 'Backend hors ligne');
+  }
+}
+
+function setStatus(type, text) {
+  document.getElementById('statusDot').className = 'status-dot ' + type;
+  document.getElementById('statusText').textContent = text;
+}
+
+function getFormValues() {
+  return {
+    station:                  document.getElementById('inp-station').value,
+    temperature_mean:   parseFloat(document.getElementById('inp-temp').value)    || 0,
+    humidity:           parseFloat(document.getElementById('inp-hum').value)     || 0,
+    precip_7d:          parseFloat(document.getElementById('inp-precip').value)  || 0,
+    ET0_7d:             parseFloat(document.getElementById('inp-et0').value)     || 0,
+    available_water_capacity: parseFloat(document.getElementById('inp-awc').value) || 0,
+    cum_water_deficit_7d:     parseFloat(document.getElementById('inp-deficit').value) || 0,
+    Kc:                 parseFloat(document.getElementById('inp-kc').value)      || 0.75,
+    radiation:          parseFloat(document.getElementById('inp-rad').value)     || 12,
+  };
+}
+
+// local preview consensus
+function localCons(d) {
+  const def = d.cum_water_deficit_7d, awc = d.available_water_capacity,
+        pr  = d.precip_7d, hum = d.humidity;
+  let s = 0;
+  if (def>18) s+=0.35; else if(def>12) s+=0.25; else if(def>6) s+=0.15;
+  if (awc<0.20) s+=0.30; else if(awc<0.30) s+=0.20; else if(awc<0.40) s+=0.10; else s-=0.10;
+  if (hum<40) s+=0.15; else if(hum<60) s+=0.08; else if(hum>75) s-=0.15;
+  if (pr<2) s+=0.10; else if(pr>20) s-=0.20;
+  const ml = Math.max(0, Math.min(1, s));
+  const no = (def<=5&&awc>=0.45)||(pr>=20&&awc>=0.35)||(ml<=0.25&&def<=8);
+  if(no) return {irrigate:false,urgency:'none'};
+  if(def>18&&awc<0.25&&hum<60) return {irrigate:true,urgency:'critical'};
+  if(def>12&&awc<0.35) return {irrigate:true,urgency:'moderate'};
+  if(def>6&&awc<0.45) return {irrigate:true,urgency:'light'};
+  if(ml>0.6) return {irrigate:true,urgency:'light'};
+  return {irrigate:false,urgency:'none'};
+}
+
+function updateBars() {
+  const d = getFormValues();
+  document.getElementById('bar-hum').style.width = Math.min(d.humidity,100)+'%';
+  document.getElementById('bv-hum').textContent  = d.humidity.toFixed(0)+'%';
+  document.getElementById('bar-awc').style.width = Math.min(d.available_water_capacity*100,100)+'%';
+  document.getElementById('bv-awc').textContent  = d.available_water_capacity.toFixed(2);
+  document.getElementById('bar-def').style.width = Math.min((d.cum_water_deficit_7d/40)*100,100)+'%';
+  document.getElementById('bv-def').textContent  = d.cum_water_deficit_7d.toFixed(1);
+  document.getElementById('bar-prec').style.width= Math.min((d.precip_7d/60)*100,100)+'%';
+  document.getElementById('bv-prec').textContent = d.precip_7d.toFixed(1)+'mm';
+
+  document.getElementById('m-temp').textContent    = d.temperature_mean.toFixed(1);
+  document.getElementById('m-precip').textContent  = d.precip_7d.toFixed(1);
+  document.getElementById('m-deficit').textContent = d.cum_water_deficit_7d.toFixed(1);
+  document.getElementById('m-humidity').textContent= d.humidity.toFixed(0);
+  const mc = document.getElementById('mc-deficit');
+  mc.className = 'metric'+(d.cum_water_deficit_7d>18?' danger':d.cum_water_deficit_7d>10?' warn':'');
+
+  const c = localCons(d);
+  const ci = document.getElementById('consBadgeForm');
+  if(c.irrigate){
+    ci.className='consensus-badge-form show irrigate';
+    ci.textContent='⚠ Consensus local: IRRIGUER ('+c.urgency+')';
+  } else {
+    ci.className='consensus-badge-form show no-irrigate';
+    ci.textContent="✓ Consensus local: PAS D'IRRIGATION";
+  }
+}
+
+['inp-temp','inp-hum','inp-precip','inp-et0','inp-awc','inp-deficit','inp-kc','inp-rad'].forEach(id=>
+  document.getElementById(id).addEventListener('input', updateBars)
+);
+
+// ─────────────────────────────────────────────
+// AGENT CALL
+// ─────────────────────────────────────────────
+async function runAgent() {
+  const btn = document.getElementById('btnRun');
+  const loader = document.getElementById('loaderWrap');
+  const placeholder = document.getElementById('decPlaceholder');
+  btn.disabled = true;
+  setStatus('loading', 'Agent en cours...');
+
+  // reset box
+  if(placeholder) placeholder.style.display='none';
+  ['dec-header-el','dec-text-el','dec-meta-el'].forEach(id=>{const e=document.getElementById(id);if(e)e.remove();});
+  const errOld = document.getElementById('errBox'); if(errOld) errOld.remove();
+  loader.className = 'loader-wrap active';
+
+  // animate steps
+  const steps = ['ls1','ls2','ls3'];
+  steps.forEach((id,i)=>setTimeout(()=>{
+    steps.forEach(s=>document.getElementById(s).classList.remove('act'));
+    document.getElementById(id).classList.add('act');
+  }, i*700));
+
+  const payload = getFormValues();
+
+  try {
+    const res = await fetch(apiUrl+'/irrigate', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(60000)
+    });
+    if(!res.ok){const e=await res.json().catch(()=>({detail:'HTTP '+res.status}));throw new Error(e.detail||'HTTP '+res.status);}
+    const data = await res.json();
+
+    loader.className='loader-wrap';
+    renderDecision(data);
+    updateMLMeta(data.ml);
+    addHistory(data.station, data.decision, data.ml.consensus_irrigate);
+    addChartPoint(data.station, data.ml.deficit, payload.precip_7d);
+    document.getElementById('m-mlprob').textContent = (data.ml.prob*100).toFixed(0)+'%';
+    setStatus('ready', 'Décision reçue (' + new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}) + ')');
+  } catch(e) {
+    loader.className='loader-wrap';
+    renderError(e.message);
+    setStatus('error','Erreur');
+  }
+  btn.disabled = false;
+}
+
+function renderDecision(data) {
+  const ml = data.ml;
+  const box = document.getElementById('decisionBox');
+  const now = new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+
+  const urgMap = {critical:['CRITIQUE','dbadge-urgent'],moderate:['MODÉRÉ','dbadge-red'],light:['LÉGER','dbadge-amber'],none:['OK','dbadge-green']};
+  const [urgLbl,urgCls] = urgMap[ml.consensus_urgency]||['—','dbadge-gray'];
+  const [irrLbl,irrCls] = ml.consensus_irrigate ? ['IRRIGATION','dbadge-red'] : ['PAS BESOIN','dbadge-green'];
+
+  const hdr = document.createElement('div'); hdr.id='dec-header-el'; hdr.className='dec-header';
+  hdr.innerHTML=`<span class="dbadge ${irrCls}">${irrLbl}</span><span class="dbadge ${urgCls}">${urgLbl}</span>`;
+
+  const txt = document.createElement('div'); txt.id='dec-text-el'; txt.className='dec-text';
+  txt.innerHTML = data.decision ? data.decision.replace(/\n/g,'<br>') : '<em style="color:rgba(255,255,255,0.3)">Pas de réponse</em>';
+
+  const meta = document.createElement('div'); meta.id='dec-meta-el'; meta.className='dec-meta';
+  meta.textContent = data.station.replace('_',' ') + ' · ' + now + ' · Groq LLaMA 3.3 70B';
+
+  box.appendChild(hdr); box.appendChild(txt); box.appendChild(meta);
+}
+
+function updateMLMeta(ml) {
+  document.getElementById('meta-prob').textContent    = (ml.prob*100).toFixed(0)+'%';
+  document.getElementById('meta-deficit').textContent = ml.deficit.toFixed(1)+' mm';
+  document.getElementById('meta-awc').textContent     = ml.awc.toFixed(2);
+  document.getElementById('meta-precip').textContent  = ml.precip.toFixed(1)+' mm';
+  document.getElementById('meta-urgency').textContent = ml.consensus_urgency.toUpperCase();
+
+  const badge = document.getElementById('metaCons');
+  if(ml.consensus_irrigate){
+    const cls = ml.consensus_urgency==='critical'?'cbadge-urgent':ml.consensus_urgency==='moderate'?'cbadge-red':'cbadge-amber';
+    badge.className='cbadge '+cls;
+    badge.textContent='IRRIGUER — '+ml.consensus_urgency.toUpperCase();
+  } else {
+    badge.className='cbadge cbadge-green';
+    badge.textContent='PAS D\'IRRIGATION';
+  }
+}
+
+function renderError(msg) {
+  const box = document.getElementById('decisionBox');
+  const e = document.createElement('div'); e.id='errBox'; e.className='error-box';
+  e.innerHTML=`<div class="error-title">✗ ERREUR BACKEND</div>
+  <div class="error-msg">${msg}<br><br>URL: ${apiUrl}<br>Vérifie: uvicorn src.api:app --reload --port 8000</div>`;
+  box.appendChild(e);
+}
+
+function addHistory(station, text, irrigate) {
+  const preview = text ? (text.length>58?text.substring(0,58)+'…':text) : '—';
+  const now = new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  historyData.unshift({station,preview,irrigate,now});
+  if(historyData.length>7) historyData.pop();
+  document.getElementById('historyList').innerHTML = historyData.map(h=>
+    `<div class="history-row">
+      <div class="hdot ${h.irrigate?'hdot-red':'hdot-green'}"></div>
+      <div class="hstation">${h.station.replace('_',' ')}</div>
+      <div class="hpreview">${h.preview}</div>
+      <div class="htime">${h.now}</div>
+    </div>`
+  ).join('');
+}
+
+function addChartPoint(station, deficit, precip) {
+  chartPoints.push({station, deficit:parseFloat(deficit.toFixed(1)), precip:parseFloat(precip.toFixed(1))});
+  if(chartPoints.length>8) chartPoints.shift();
+  if(chart){
+    chart.data.labels = chartPoints.map((d,i)=>d.station.replace('_',' ')+'#'+(i+1));
+    chart.data.datasets[0].data = chartPoints.map(d=>d.deficit);
+    chart.data.datasets[1].data = chartPoints.map(d=>d.precip);
+    chart.update();
+  }
+}
+
+function initChart() {
+  chart = new Chart(document.getElementById('chartDeficit'),{
+    type:'bar',
+    data:{labels:[],datasets:[
+      {label:'Déficit',data:[],backgroundColor:'#c93535',borderRadius:5},
+      {label:'Précip.',data:[],backgroundColor:'#2ecc8a',borderRadius:5}
+    ]},
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false}},
+      scales:{
+        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:11}}},
+        x:{grid:{display:false},ticks:{font:{size:10},maxRotation:20}}
+      }
+    }
+  });
+}
+
+updateBars();
+initChart();
+setStatus('ready','Prêt');
+</script>
+</body>
+</html>

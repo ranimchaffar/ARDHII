@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agrismart_dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/clean/crop_clean.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/clean/meteo_clean.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/clean/soil_clean.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/features/model_dataset.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/merged/merged_dataset.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/models/irrigation_dl_mlp.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/models/irrigation_model_xgb.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/models/scaler.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/crop_raw.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/meteo_raw_full.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/soil_raw.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/best_irrigation_model.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/irrigation_model_gradientboosting.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/irrigation_model_lightgbm.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/irrigation_model_randomforest.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/irrigation_model_ridge.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/irrigation_model_xgboost.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/scaler.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/feature_importance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/model_comparison_20260419_0113.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/model_comparison_anti_overfit_20260419_0128.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/model_comparison_anti_overfit_20260419_1658.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/clean.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/collect.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/dl_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/merge.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_and_evaluate_models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_dl_mlp.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3BciVTzH4tVA1DRbUHndM4aLRN1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "RACHA",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/ranni/PycharmProjects/irrigation_project"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-02acdf704d18-cbfc7b97e6b2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.28539.27" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="" />
+      <created>1774794785439</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774794785439</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

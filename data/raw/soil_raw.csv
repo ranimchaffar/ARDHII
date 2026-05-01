@@ -1,0 +1,28 @@
+station,lat,lon,region,gouvernorat,clay_pct,sand_pct,silt_pct,organic_carbon,bulk_density,field_capacity,wilting_point,available_water_capacity,soil_type,soil_salinity
+Le_Kef,36.182,8.7145,Nord-Ouest,Le Kef,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Nefza,36.976,9.0827,Nord-Ouest,Béja,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Beja,36.726,9.1817,Nord-Ouest,Béja,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Ain_Drahem,36.7749,8.6831,Nord-Ouest,Jendouba,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Jendouba,36.5012,8.7757,Nord-Ouest,Jendouba,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Bousalem,36.6357,8.9753,Nord-Ouest,Jendouba,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Siliana,36.0849,9.3706,Nord-Ouest,Siliana,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Tabarka,36.9139,8.7472,Nord-Ouest,Jendouba,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Tunis,36.8065,10.1815,Nord-Est,Tunis,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Bizerte,37.2744,9.8739,Nord-Est,Bizerte,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Sejenane,37.0597,9.2461,Nord-Est,Bizerte,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Nabeul,36.4561,10.7376,Nord-Est,Nabeul,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Manouba,36.8095,10.0934,Nord-Est,Manouba,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Ariana,36.8625,10.1956,Nord-Est,Ariana,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Haouaria,37.0359,11.0128,Nord-Est,Nabeul,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Zaghouan,36.4027,10.1429,Nord-Est,Zaghouan,28.5,34.0,37.5,1.75,1.38,0.4995,0.1445,0.355,limoneux,0.175
+Sousse,35.8254,10.636,Centre-Est,Sousse,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Monastir,35.7643,10.8113,Centre-Est,Monastir,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Mahdia,35.5047,11.0622,Centre-Est,Mahdia,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Sfax,34.7406,10.7603,Centre-Est,Sfax,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Kairouan,35.6781,10.0963,Centre,Kairouan,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Kasserine,35.1676,8.8365,Centre-Ouest,Kasserine,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Sidi_Bouzid,35.0382,9.4844,Centre,Sidi Bouzid,24.0,42.0,34.0,1.25,1.42,0.4035,0.132,0.2715,limoneux,0.125
+Gabes,33.8815,10.0982,Sud-Est,Gabès,17.0,58.0,25.0,0.65,1.52,0.2787,0.109,0.1697,sableux,0.065
+Medenine,33.3549,10.5055,Sud-Est,Médenine,17.0,58.0,25.0,0.65,1.52,0.2787,0.109,0.1697,sableux,0.065
+Tataouine,32.9211,10.451,Sud-Est,Tataouine,17.0,58.0,25.0,0.65,1.52,0.2787,0.109,0.1697,sableux,0.065
+Gafsa,34.425,8.7842,Sud-Ouest,Gafsa,17.0,58.0,25.0,0.65,1.52,0.2787,0.109,0.1697,sableux,0.065

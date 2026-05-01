@@ -1,0 +1,6 @@
+Modèle,MAE,RMSE,R2
+RandomForest,0.0,0.009,0.9996
+GradientBoosting,0.0,0.014,0.9992
+XGBoost,0.002,0.035,0.9949
+LightGBM,0.005,0.032,0.9959
+Ridge,0.256,0.313,0.5988
