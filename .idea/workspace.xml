@@ -4,7 +4,33 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="" />
+    <list default="true" id="ba719a90-2588-4dfc-86c5-7910f2daf4c0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/backend/routes/irrigation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/backend/schemas/irrigation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/backend/services/irrigation_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/models/irrigation_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/providers/irrigation_provider.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/dashboard_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/irrigation_input_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/irrigation_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/irrigation_result_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/services/irrigation_service.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PythonProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/backend/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/backend/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/screens/home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/lib/services/api_service.dart" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/lib/services/api_service.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugin_registrant.cc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugin_registrant.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/linux/flutter/generated_plugins.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/macos/Flutter/GeneratedPluginRegistrant.swift" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/macos/Flutter/GeneratedPluginRegistrant.swift" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugin_registrant.cc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugin_registrant.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/ARDHII/frontend/windows/flutter/generated_plugins.cmake" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -19,7 +45,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/ARDHII" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
@@ -36,11 +62,19 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "RACHA",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "app__mobile",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Users/ranni/PycharmProjects/irrigation_project"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ranni\PycharmProjects\irrigation_project\ARDHII\frontend\lib\models" />
+      <recent name="C:\Users\ranni\PycharmProjects\irrigation_project" />
+      <recent name="C:\Users\ranni\PycharmProjects\irrigation_project\ARDHII\backend" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
