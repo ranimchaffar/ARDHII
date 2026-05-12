@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Temp folders
+temp/
+
+# Model files (anywhere)
+*.keras
+*.pkl
+*.h5
+
+# Specific saved models
+models/saved/*.pkl
+models/saved/*.keras
+models/saved/*.h5
+*.pth
