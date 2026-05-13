@@ -1,0 +1,684 @@
+2026-04-20 20:10:30,328 [INFO] Grid generated: 132 points at 0.5° resolution
+2026-04-20 20:10:30,402 [INFO] ============================================================
+2026-04-20 20:10:30,402 [INFO]   AgriSmart — Offline Pre-trainer
+2026-04-20 20:10:30,402 [INFO]   Grid points  : 132
+2026-04-20 20:10:30,403 [INFO]   MODIS period : 2015-01-01 → 2026-04-20
+2026-04-20 20:10:30,403 [INFO]   LSTM epochs  : 200
+2026-04-20 20:10:30,403 [INFO]   Registry dir : C:/Users/PC/agrismart_tunisie\model_registry
+2026-04-20 20:10:30,403 [INFO] ============================================================
+2026-04-20 20:10:30,404 [INFO] 
+[1/132] Processing (30.5, 8.0)...
+2026-04-20 20:10:33,003 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:11:12,496 [INFO]   Train: RMSE=0.0256 | R²=-0.0080
+2026-04-20 20:11:12,585 [INFO]   ✅ Done in 42.2s | Total: 0.7min | ETA: 92min
+2026-04-20 20:11:13,086 [INFO] 
+[2/132] Processing (30.5, 8.5)...
+2026-04-20 20:11:15,300 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:11:52,788 [INFO]   Train: RMSE=0.0219 | R²=0.1814
+2026-04-20 20:11:52,925 [INFO]   ✅ Done in 39.8s | Total: 1.4min | ETA: 86min
+2026-04-20 20:11:53,427 [INFO] 
+[3/132] Processing (30.5, 9.0)...
+2026-04-20 20:11:56,014 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:12:40,179 [INFO]   Train: RMSE=0.0210 | R²=0.0609
+2026-04-20 20:12:40,241 [INFO]   ✅ Done in 46.8s | Total: 2.2min | ETA: 101min
+2026-04-20 20:12:40,743 [INFO] 
+[4/132] Processing (30.5, 9.5)...
+2026-04-20 20:12:43,048 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:13:23,269 [INFO]   Train: RMSE=0.0268 | R²=0.6377
+2026-04-20 20:13:23,329 [INFO]   ✅ Done in 42.6s | Total: 2.9min | ETA: 91min
+2026-04-20 20:13:23,831 [INFO] 
+[5/132] Processing (30.5, 10.0)...
+2026-04-20 20:13:26,151 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:14:07,131 [INFO]   Train: RMSE=0.0257 | R²=-0.0398
+2026-04-20 20:14:07,191 [INFO]   ✅ Done in 43.4s | Total: 3.6min | ETA: 92min
+2026-04-20 20:14:07,692 [INFO] 
+[6/132] Processing (30.5, 10.5)...
+2026-04-20 20:14:10,301 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:15:06,069 [INFO]   Train: RMSE=0.0211 | R²=0.1640
+2026-04-20 20:15:06,168 [INFO]   ✅ Done in 58.5s | Total: 4.6min | ETA: 123min
+2026-04-20 20:15:06,669 [INFO] 
+[7/132] Processing (30.5, 11.0)...
+2026-04-20 20:15:09,544 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:16:06,617 [INFO]   Train: RMSE=0.0237 | R²=-0.1288
+2026-04-20 20:16:06,694 [INFO]   ✅ Done in 60.0s | Total: 5.6min | ETA: 125min
+2026-04-20 20:16:07,194 [INFO] 
+[8/132] Processing (30.5, 11.5)...
+2026-04-20 20:16:09,531 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:16:47,900 [INFO]   Train: RMSE=0.0223 | R²=0.3636
+2026-04-20 20:16:47,955 [INFO]   ✅ Done in 40.8s | Total: 6.3min | ETA: 84min
+2026-04-20 20:16:48,456 [INFO] 
+[9/132] Processing (31.0, 8.0)...
+2026-04-20 20:16:51,783 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:17:29,366 [INFO]   Train: RMSE=0.0164 | R²=0.4419
+2026-04-20 20:17:29,431 [INFO]   ✅ Done in 41.0s | Total: 7.0min | ETA: 84min
+2026-04-20 20:17:29,932 [INFO] 
+[10/132] Processing (31.0, 8.5)...
+2026-04-20 20:17:32,124 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:18:08,293 [INFO]   Train: RMSE=0.0231 | R²=-0.0746
+2026-04-20 20:18:08,355 [INFO]   ✅ Done in 38.4s | Total: 7.6min | ETA: 78min
+2026-04-20 20:18:08,856 [INFO] 
+[11/132] Processing (31.0, 9.0)...
+2026-04-20 20:18:11,198 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:18:48,733 [INFO]   Train: RMSE=0.0346 | R²=0.5794
+2026-04-20 20:18:48,792 [INFO]   ✅ Done in 39.9s | Total: 8.3min | ETA: 81min
+2026-04-20 20:18:49,293 [INFO] 
+[12/132] Processing (31.0, 9.5)...
+2026-04-20 20:18:51,485 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:19:28,508 [INFO]   Train: RMSE=0.0204 | R²=0.2112
+2026-04-20 20:19:28,577 [INFO]   ✅ Done in 39.3s | Total: 9.0min | ETA: 79min
+2026-04-20 20:19:29,078 [INFO] 
+[13/132] Processing (31.0, 10.0)...
+2026-04-20 20:19:31,290 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:20:12,119 [INFO]   Train: RMSE=0.0357 | R²=0.5125
+2026-04-20 20:20:12,186 [INFO]   ✅ Done in 43.1s | Total: 9.7min | ETA: 85min
+2026-04-20 20:20:12,687 [INFO] 
+[14/132] Processing (31.0, 10.5)...
+2026-04-20 20:20:14,874 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:20:53,672 [INFO]   Train: RMSE=0.0189 | R²=0.4365
+2026-04-20 20:20:53,752 [INFO]   ✅ Done in 41.1s | Total: 10.4min | ETA: 81min
+2026-04-20 20:20:54,254 [INFO] 
+[15/132] Processing (31.0, 11.0)...
+2026-04-20 20:20:56,644 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:21:33,392 [INFO]   Train: RMSE=0.0244 | R²=-0.0097
+2026-04-20 20:21:33,462 [INFO]   ✅ Done in 39.2s | Total: 11.1min | ETA: 76min
+2026-04-20 20:21:33,963 [INFO] 
+[16/132] Processing (31.0, 11.5)...
+2026-04-20 20:21:36,188 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:22:14,636 [INFO]   Train: RMSE=0.0142 | R²=0.6623
+2026-04-20 20:22:14,713 [INFO]   ✅ Done in 40.7s | Total: 11.7min | ETA: 79min
+2026-04-20 20:22:15,214 [INFO] 
+[17/132] Processing (31.5, 7.5)...
+2026-04-20 20:22:17,664 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:22:58,540 [INFO]   Train: RMSE=0.0228 | R²=0.2829
+2026-04-20 20:22:58,601 [INFO]   ✅ Done in 43.4s | Total: 12.5min | ETA: 83min
+2026-04-20 20:22:59,102 [INFO] 
+[18/132] Processing (31.5, 8.0)...
+2026-04-20 20:23:01,397 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:23:42,752 [INFO]   Train: RMSE=0.0264 | R²=0.2949
+2026-04-20 20:23:42,818 [INFO]   ✅ Done in 43.7s | Total: 13.2min | ETA: 83min
+2026-04-20 20:23:43,319 [INFO] 
+[19/132] Processing (31.5, 8.5)...
+2026-04-20 20:23:45,460 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:24:23,353 [INFO]   Train: RMSE=0.0155 | R²=0.4559
+2026-04-20 20:24:23,413 [INFO]   ✅ Done in 40.1s | Total: 13.9min | ETA: 76min
+2026-04-20 20:24:23,914 [INFO] 
+[20/132] Processing (31.5, 9.0)...
+2026-04-20 20:24:26,476 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:25:03,856 [INFO]   Train: RMSE=0.0220 | R²=0.5033
+2026-04-20 20:25:03,918 [INFO]   ✅ Done in 40.0s | Total: 14.6min | ETA: 75min
+2026-04-20 20:25:04,419 [INFO] 
+[21/132] Processing (31.5, 9.5)...
+2026-04-20 20:25:06,746 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:25:43,436 [INFO]   Train: RMSE=0.0231 | R²=0.3680
+2026-04-20 20:25:43,498 [INFO]   ✅ Done in 39.1s | Total: 15.2min | ETA: 72min
+2026-04-20 20:25:43,999 [INFO] 
+[22/132] Processing (31.5, 10.0)...
+2026-04-20 20:25:46,512 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:26:24,282 [INFO]   Train: RMSE=0.0401 | R²=-0.0084
+2026-04-20 20:26:24,345 [INFO]   ✅ Done in 40.3s | Total: 15.9min | ETA: 74min
+2026-04-20 20:26:24,846 [INFO] 
+[23/132] Processing (31.5, 10.5)...
+2026-04-20 20:26:27,079 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:27:03,468 [INFO]   Train: RMSE=0.0253 | R²=0.4888
+2026-04-20 20:27:03,535 [INFO]   ✅ Done in 38.7s | Total: 16.6min | ETA: 70min
+2026-04-20 20:27:04,035 [INFO] 
+[24/132] Processing (31.5, 11.0)...
+2026-04-20 20:27:06,155 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:27:43,625 [INFO]   Train: RMSE=0.0431 | R²=0.4731
+2026-04-20 20:27:43,686 [INFO]   ✅ Done in 39.6s | Total: 17.2min | ETA: 71min
+2026-04-20 20:27:44,187 [INFO] 
+[25/132] Processing (31.5, 11.5)...
+2026-04-20 20:27:46,621 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:28:24,053 [INFO]   Train: RMSE=0.0389 | R²=0.3624
+2026-04-20 20:28:24,113 [INFO]   ✅ Done in 39.9s | Total: 17.9min | ETA: 71min
+2026-04-20 20:28:24,614 [INFO] 
+[26/132] Processing (32.0, 7.5)...
+2026-04-20 20:28:26,820 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:29:05,643 [INFO]   Train: RMSE=0.0168 | R²=0.8158
+2026-04-20 20:29:05,715 [INFO]   ✅ Done in 41.1s | Total: 18.6min | ETA: 73min
+2026-04-20 20:29:06,216 [INFO] 
+[27/132] Processing (32.0, 8.0)...
+2026-04-20 20:29:08,443 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:29:45,533 [INFO]   Train: RMSE=0.0249 | R²=0.4594
+2026-04-20 20:29:45,599 [INFO]   ✅ Done in 39.4s | Total: 19.3min | ETA: 69min
+2026-04-20 20:29:46,100 [INFO] 
+[28/132] Processing (32.0, 8.5)...
+2026-04-20 20:29:48,264 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:30:27,765 [INFO]   Train: RMSE=0.0403 | R²=0.6871
+2026-04-20 20:30:27,829 [INFO]   ✅ Done in 41.7s | Total: 20.0min | ETA: 72min
+2026-04-20 20:30:28,331 [INFO] 
+[29/132] Processing (32.0, 9.0)...
+2026-04-20 20:30:30,822 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:31:08,691 [INFO]   Train: RMSE=0.0271 | R²=0.1705
+2026-04-20 20:31:08,759 [INFO]   ✅ Done in 40.4s | Total: 20.6min | ETA: 69min
+2026-04-20 20:31:09,259 [INFO] 
+[30/132] Processing (32.0, 9.5)...
+2026-04-20 20:31:14,238 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:31:50,793 [INFO]   Train: RMSE=0.0224 | R²=0.6185
+2026-04-20 20:31:50,851 [INFO]   ✅ Done in 41.6s | Total: 21.3min | ETA: 71min
+2026-04-20 20:31:51,352 [INFO] 
+[31/132] Processing (32.0, 10.0)...
+2026-04-20 20:31:53,673 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:32:28,908 [INFO]   Train: RMSE=0.0237 | R²=0.4538
+2026-04-20 20:32:28,969 [INFO]   ✅ Done in 37.6s | Total: 22.0min | ETA: 63min
+2026-04-20 20:32:29,471 [INFO] 
+[32/132] Processing (32.0, 10.5)...
+2026-04-20 20:32:31,715 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:33:08,030 [INFO]   Train: RMSE=0.0219 | R²=0.5709
+2026-04-20 20:33:08,091 [INFO]   ✅ Done in 38.6s | Total: 22.6min | ETA: 64min
+2026-04-20 20:33:08,592 [INFO] 
+[33/132] Processing (32.0, 11.0)...
+2026-04-20 20:33:11,182 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:33:50,080 [INFO]   Train: RMSE=0.0214 | R²=0.5151
+2026-04-20 20:33:50,137 [INFO]   ✅ Done in 41.5s | Total: 23.3min | ETA: 69min
+2026-04-20 20:33:50,638 [INFO] 
+[34/132] Processing (32.0, 11.5)...
+2026-04-20 20:33:52,997 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:34:39,155 [INFO]   Train: RMSE=0.0229 | R²=0.6397
+2026-04-20 20:34:39,237 [INFO]   ✅ Done in 48.6s | Total: 24.1min | ETA: 79min
+2026-04-20 20:34:39,737 [INFO] 
+[35/132] Processing (32.5, 7.5)...
+2026-04-20 20:34:43,598 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:35:28,883 [INFO]   Train: RMSE=0.0382 | R²=0.0189
+2026-04-20 20:35:28,945 [INFO]   ✅ Done in 49.2s | Total: 25.0min | ETA: 80min
+2026-04-20 20:35:29,446 [INFO] 
+[36/132] Processing (32.5, 8.0)...
+2026-04-20 20:35:31,584 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:36:09,553 [INFO]   Train: RMSE=0.0278 | R²=0.4433
+2026-04-20 20:36:09,617 [INFO]   ✅ Done in 40.2s | Total: 25.7min | ETA: 64min
+2026-04-20 20:36:10,119 [INFO] 
+[37/132] Processing (32.5, 8.5)...
+2026-04-20 20:36:12,496 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:36:49,296 [INFO]   Train: RMSE=0.0236 | R²=0.5604
+2026-04-20 20:36:49,361 [INFO]   ✅ Done in 39.2s | Total: 26.3min | ETA: 62min
+2026-04-20 20:36:49,862 [INFO] 
+[38/132] Processing (32.5, 9.0)...
+2026-04-20 20:36:52,151 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:37:28,262 [INFO]   Train: RMSE=0.0252 | R²=0.6379
+2026-04-20 20:37:28,318 [INFO]   ✅ Done in 38.5s | Total: 27.0min | ETA: 60min
+2026-04-20 20:37:28,819 [INFO] 
+[39/132] Processing (32.5, 9.5)...
+2026-04-20 20:37:31,151 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:38:08,506 [INFO]   Train: RMSE=0.0203 | R²=0.7216
+2026-04-20 20:38:08,568 [INFO]   ✅ Done in 39.7s | Total: 27.6min | ETA: 62min
+2026-04-20 20:38:09,069 [INFO] 
+[40/132] Processing (32.5, 10.0)...
+2026-04-20 20:38:11,258 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:38:48,507 [INFO]   Train: RMSE=0.0303 | R²=0.8023
+2026-04-20 20:38:48,569 [INFO]   ✅ Done in 39.5s | Total: 28.3min | ETA: 61min
+2026-04-20 20:38:49,070 [INFO] 
+[41/132] Processing (32.5, 10.5)...
+2026-04-20 20:38:52,026 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:39:44,956 [INFO]   Train: RMSE=0.0156 | R²=0.8219
+2026-04-20 20:39:45,025 [INFO]   ✅ Done in 56.0s | Total: 29.2min | ETA: 85min
+2026-04-20 20:39:45,526 [INFO] 
+[42/132] Processing (32.5, 11.0)...
+2026-04-20 20:39:48,024 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:40:30,391 [INFO]   Train: RMSE=0.0318 | R²=0.2942
+2026-04-20 20:40:30,465 [INFO]   ✅ Done in 44.9s | Total: 30.0min | ETA: 67min
+2026-04-20 20:40:30,966 [INFO] 
+[43/132] Processing (32.5, 11.5)...
+2026-04-20 20:40:33,251 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:41:11,218 [INFO]   Train: RMSE=0.0168 | R²=0.8388
+2026-04-20 20:41:11,278 [INFO]   ✅ Done in 40.3s | Total: 30.7min | ETA: 60min
+2026-04-20 20:41:11,778 [INFO] 
+[44/132] Processing (33.0, 7.5)...
+2026-04-20 20:41:13,931 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:41:51,503 [INFO]   Train: RMSE=0.0428 | R²=0.0222
+2026-04-20 20:41:51,567 [INFO]   ✅ Done in 39.8s | Total: 31.4min | ETA: 58min
+2026-04-20 20:41:52,068 [INFO] 
+[45/132] Processing (33.0, 8.0)...
+2026-04-20 20:41:54,457 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:42:33,899 [INFO]   Train: RMSE=0.0363 | R²=0.5438
+2026-04-20 20:42:33,962 [INFO]   ✅ Done in 41.9s | Total: 32.1min | ETA: 61min
+2026-04-20 20:42:34,463 [INFO] 
+[46/132] Processing (33.0, 8.5)...
+2026-04-20 20:42:37,390 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:43:23,404 [INFO]   Train: RMSE=0.0199 | R²=0.8081
+2026-04-20 20:43:23,472 [INFO]   ✅ Done in 49.0s | Total: 32.9min | ETA: 70min
+2026-04-20 20:43:23,973 [INFO] 
+[47/132] Processing (33.0, 9.0)...
+2026-04-20 20:43:26,371 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:44:04,955 [INFO]   Train: RMSE=0.0265 | R²=0.5872
+2026-04-20 20:44:05,018 [INFO]   ✅ Done in 41.0s | Total: 33.6min | ETA: 58min
+2026-04-20 20:44:05,518 [INFO] 
+[48/132] Processing (33.0, 9.5)...
+2026-04-20 20:44:07,754 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:44:45,975 [INFO]   Train: RMSE=0.0346 | R²=0.6559
+2026-04-20 20:44:46,041 [INFO]   ✅ Done in 40.5s | Total: 34.3min | ETA: 57min
+2026-04-20 20:44:46,542 [INFO] 
+[49/132] Processing (33.0, 10.0)...
+2026-04-20 20:44:48,802 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:45:27,020 [INFO]   Train: RMSE=0.0236 | R²=0.6981
+2026-04-20 20:45:27,083 [INFO]   ✅ Done in 40.5s | Total: 34.9min | ETA: 56min
+2026-04-20 20:45:27,584 [INFO] 
+[50/132] Processing (33.0, 10.5)...
+2026-04-20 20:45:29,747 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:46:09,951 [INFO]   Train: RMSE=0.0227 | R²=0.6953
+2026-04-20 20:46:10,023 [INFO]   ✅ Done in 42.4s | Total: 35.7min | ETA: 58min
+2026-04-20 20:46:10,524 [INFO] 
+[51/132] Processing (33.0, 11.0)...
+2026-04-20 20:46:13,264 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:46:53,916 [INFO]   Train: RMSE=0.0472 | R²=0.7302
+2026-04-20 20:46:53,971 [INFO]   ✅ Done in 43.4s | Total: 36.4min | ETA: 59min
+2026-04-20 20:46:54,473 [INFO] 
+[52/132] Processing (33.0, 11.5)...
+2026-04-20 20:46:56,742 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:47:34,454 [INFO]   Train: RMSE=0.0374 | R²=0.6905
+2026-04-20 20:47:34,510 [INFO]   ✅ Done in 40.0s | Total: 37.1min | ETA: 53min
+2026-04-20 20:47:35,011 [INFO] 
+[53/132] Processing (33.5, 7.5)...
+2026-04-20 20:47:37,298 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:48:14,647 [INFO]   Train: RMSE=0.0394 | R²=0.7003
+2026-04-20 20:48:14,710 [INFO]   ✅ Done in 39.7s | Total: 37.7min | ETA: 52min
+2026-04-20 20:48:15,210 [INFO] 
+[54/132] Processing (33.5, 8.0)...
+2026-04-20 20:48:17,399 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:48:52,994 [INFO]   Train: RMSE=0.0305 | R²=0.6592
+2026-04-20 20:48:53,051 [INFO]   ✅ Done in 37.8s | Total: 38.4min | ETA: 49min
+2026-04-20 20:48:53,552 [INFO] 
+[55/132] Processing (33.5, 8.5)...
+2026-04-20 20:48:56,001 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:49:33,713 [INFO]   Train: RMSE=0.0167 | R²=0.8766
+2026-04-20 20:49:33,786 [INFO]   ✅ Done in 40.2s | Total: 39.1min | ETA: 52min
+2026-04-20 20:49:34,287 [INFO] 
+[56/132] Processing (33.5, 9.0)...
+2026-04-20 20:49:36,607 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:50:22,015 [INFO]   Train: RMSE=0.0179 | R²=0.8644
+2026-04-20 20:50:22,285 [INFO]   ✅ Done in 48.0s | Total: 39.9min | ETA: 61min
+2026-04-20 20:50:22,786 [INFO] 
+[57/132] Processing (33.5, 9.5)...
+2026-04-20 20:50:25,708 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:51:08,776 [INFO]   Train: RMSE=0.0206 | R²=0.8041
+2026-04-20 20:51:08,840 [INFO]   ✅ Done in 46.1s | Total: 40.6min | ETA: 58min
+2026-04-20 20:51:09,341 [INFO] 
+[58/132] Processing (33.5, 10.0)...
+2026-04-20 20:51:11,568 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:51:52,178 [INFO]   Train: RMSE=0.0199 | R²=0.7955
+2026-04-20 20:51:52,242 [INFO]   ✅ Done in 42.9s | Total: 41.4min | ETA: 53min
+2026-04-20 20:51:52,744 [INFO] 
+[59/132] Processing (33.5, 10.5)...
+2026-04-20 20:51:54,950 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:52:36,748 [INFO]   Train: RMSE=0.0350 | R²=0.7013
+2026-04-20 20:52:36,816 [INFO]   ✅ Done in 44.1s | Total: 42.1min | ETA: 54min
+2026-04-20 20:52:37,317 [INFO] 
+[60/132] Processing (33.5, 11.0)...
+2026-04-20 20:52:39,578 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:53:20,860 [INFO]   Train: RMSE=0.0695 | R²=0.4326
+2026-04-20 20:53:20,913 [INFO]   ✅ Done in 43.6s | Total: 42.8min | ETA: 52min
+2026-04-20 20:53:21,414 [INFO] 
+[61/132] Processing (33.5, 11.5)...
+2026-04-20 20:53:23,742 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:54:05,814 [INFO]   Train: RMSE=0.0230 | R²=0.7902
+2026-04-20 20:54:05,881 [INFO]   ✅ Done in 44.5s | Total: 43.6min | ETA: 53min
+2026-04-20 20:54:06,382 [INFO] 
+[62/132] Processing (34.0, 7.5)...
+2026-04-20 20:54:08,550 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:54:49,421 [INFO]   Train: RMSE=0.0297 | R²=0.8446
+2026-04-20 20:54:49,483 [INFO]   ✅ Done in 43.1s | Total: 44.3min | ETA: 50min
+2026-04-20 20:54:49,984 [INFO] 
+[63/132] Processing (34.0, 8.0)...
+2026-04-20 20:54:52,372 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:55:33,779 [INFO]   Train: RMSE=0.0410 | R²=0.4219
+2026-04-20 20:55:33,846 [INFO]   ✅ Done in 43.9s | Total: 45.1min | ETA: 50min
+2026-04-20 20:55:34,347 [INFO] 
+[64/132] Processing (34.0, 8.5)...
+2026-04-20 20:55:36,559 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:56:17,862 [INFO]   Train: RMSE=0.0226 | R²=0.7887
+2026-04-20 20:56:17,920 [INFO]   ✅ Done in 43.6s | Total: 45.8min | ETA: 49min
+2026-04-20 20:56:18,421 [INFO] 
+[65/132] Processing (34.0, 9.0)...
+2026-04-20 20:56:20,794 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:56:56,313 [INFO]   Train: RMSE=0.0209 | R²=0.8430
+2026-04-20 20:56:56,371 [INFO]   ✅ Done in 37.9s | Total: 46.4min | ETA: 42min
+2026-04-20 20:56:56,872 [INFO] 
+[66/132] Processing (34.0, 9.5)...
+2026-04-20 20:56:59,167 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:57:35,105 [INFO]   Train: RMSE=0.0193 | R²=0.8750
+2026-04-20 20:57:35,170 [INFO]   ✅ Done in 38.3s | Total: 47.1min | ETA: 42min
+2026-04-20 20:57:35,671 [INFO] 
+[67/132] Processing (34.0, 10.0)...
+2026-04-20 20:57:37,942 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:58:13,355 [INFO]   Train: RMSE=0.0300 | R²=0.6436
+2026-04-20 20:58:13,419 [INFO]   ✅ Done in 37.7s | Total: 47.7min | ETA: 41min
+2026-04-20 20:58:13,920 [INFO] 
+[68/132] Processing (34.0, 10.5)...
+2026-04-20 20:58:16,099 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:58:53,951 [INFO]   Train: RMSE=0.0192 | R²=0.8864
+2026-04-20 20:58:54,102 [INFO]   ✅ Done in 40.2s | Total: 48.4min | ETA: 43min
+2026-04-20 20:58:54,604 [INFO] 
+[69/132] Processing (34.0, 11.0)...
+2026-04-20 20:58:57,229 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 20:59:39,140 [INFO]   Train: RMSE=0.0312 | R²=0.7088
+2026-04-20 20:59:39,212 [INFO]   ✅ Done in 44.6s | Total: 49.1min | ETA: 47min
+2026-04-20 20:59:39,713 [INFO] 
+[70/132] Processing (34.0, 11.5)...
+2026-04-20 20:59:42,230 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:00:24,504 [INFO]   Train: RMSE=0.0185 | R²=0.8852
+2026-04-20 21:00:24,568 [INFO]   ✅ Done in 44.9s | Total: 49.9min | ETA: 46min
+2026-04-20 21:00:25,069 [INFO] 
+[71/132] Processing (34.5, 7.5)...
+2026-04-20 21:00:27,445 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:01:08,310 [INFO]   Train: RMSE=0.0251 | R²=0.8065
+2026-04-20 21:01:08,364 [INFO]   ✅ Done in 43.3s | Total: 50.6min | ETA: 44min
+2026-04-20 21:01:08,865 [INFO] 
+[72/132] Processing (34.5, 8.0)...
+2026-04-20 21:01:11,130 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:01:52,878 [INFO]   Train: RMSE=0.0606 | R²=0.4500
+2026-04-20 21:01:52,933 [INFO]   ✅ Done in 44.1s | Total: 51.4min | ETA: 44min
+2026-04-20 21:01:53,434 [INFO] 
+[73/132] Processing (34.5, 8.5)...
+2026-04-20 21:01:55,904 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:02:37,724 [INFO]   Train: RMSE=0.0189 | R²=0.8831
+2026-04-20 21:02:37,793 [INFO]   ✅ Done in 44.4s | Total: 52.1min | ETA: 44min
+2026-04-20 21:02:38,294 [INFO] 
+[74/132] Processing (34.5, 9.0)...
+2026-04-20 21:02:40,471 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:03:20,875 [INFO]   Train: RMSE=0.0215 | R²=0.8465
+2026-04-20 21:03:20,936 [INFO]   ✅ Done in 42.6s | Total: 52.8min | ETA: 41min
+2026-04-20 21:03:21,437 [INFO] 
+[75/132] Processing (34.5, 9.5)...
+2026-04-20 21:03:23,801 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:04:04,780 [INFO]   Train: RMSE=0.0404 | R²=0.3834
+2026-04-20 21:04:04,845 [INFO]   ✅ Done in 43.4s | Total: 53.6min | ETA: 41min
+2026-04-20 21:04:05,347 [INFO] 
+[76/132] Processing (34.5, 10.0)...
+2026-04-20 21:04:07,563 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:04:48,861 [INFO]   Train: RMSE=0.0210 | R²=0.8255
+2026-04-20 21:04:48,942 [INFO]   ✅ Done in 43.6s | Total: 54.3min | ETA: 41min
+2026-04-20 21:04:49,443 [INFO] 
+[77/132] Processing (34.5, 10.5)...
+2026-04-20 21:04:52,150 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:05:33,718 [INFO]   Train: RMSE=0.0329 | R²=0.6784
+2026-04-20 21:05:33,786 [INFO]   ✅ Done in 44.3s | Total: 55.1min | ETA: 41min
+2026-04-20 21:05:34,287 [INFO] 
+[78/132] Processing (34.5, 11.0)...
+2026-04-20 21:05:36,823 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:06:14,810 [INFO]   Train: RMSE=0.0232 | R²=0.7670
+2026-04-20 21:06:14,872 [INFO]   ✅ Done in 40.6s | Total: 55.7min | ETA: 37min
+2026-04-20 21:06:15,373 [INFO] 
+[79/132] Processing (34.5, 11.5)...
+2026-04-20 21:06:17,997 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:06:53,962 [INFO]   Train: RMSE=0.0230 | R²=0.8402
+2026-04-20 21:06:54,029 [INFO]   ✅ Done in 38.7s | Total: 56.4min | ETA: 34min
+2026-04-20 21:06:54,530 [INFO] 
+[80/132] Processing (35.0, 7.5)...
+2026-04-20 21:06:56,630 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:07:32,656 [INFO]   Train: RMSE=0.0518 | R²=0.4481
+2026-04-20 21:07:32,721 [INFO]   ✅ Done in 38.2s | Total: 57.0min | ETA: 33min
+2026-04-20 21:07:33,222 [INFO] 
+[81/132] Processing (35.0, 8.0)...
+2026-04-20 21:07:35,639 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:08:10,120 [INFO]   Train: RMSE=0.0160 | R²=0.9326
+2026-04-20 21:08:10,179 [INFO]   ✅ Done in 37.0s | Total: 57.7min | ETA: 31min
+2026-04-20 21:08:10,680 [INFO] 
+[82/132] Processing (35.0, 8.5)...
+2026-04-20 21:08:12,906 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:08:48,290 [INFO]   Train: RMSE=0.0213 | R²=0.8799
+2026-04-20 21:08:48,347 [INFO]   ✅ Done in 37.7s | Total: 58.3min | ETA: 31min
+2026-04-20 21:08:48,848 [INFO] 
+[83/132] Processing (35.0, 9.0)...
+2026-04-20 21:08:51,208 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:09:34,139 [INFO]   Train: RMSE=0.0229 | R²=0.8691
+2026-04-20 21:09:34,208 [INFO]   ✅ Done in 45.4s | Total: 59.1min | ETA: 37min
+2026-04-20 21:09:34,709 [INFO] 
+[84/132] Processing (35.0, 9.5)...
+2026-04-20 21:09:36,846 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:10:17,796 [INFO]   Train: RMSE=0.0274 | R²=0.9001
+2026-04-20 21:10:17,852 [INFO]   ✅ Done in 43.1s | Total: 59.8min | ETA: 35min
+2026-04-20 21:10:18,353 [INFO] 
+[85/132] Processing (35.0, 10.0)...
+2026-04-20 21:10:20,745 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:11:00,163 [INFO]   Train: RMSE=0.0155 | R²=0.9238
+2026-04-20 21:11:00,229 [INFO]   ✅ Done in 41.9s | Total: 60.5min | ETA: 33min
+2026-04-20 21:11:00,730 [INFO] 
+[86/132] Processing (35.0, 10.5)...
+2026-04-20 21:11:02,946 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:11:38,655 [INFO]   Train: RMSE=0.0447 | R²=0.8018
+2026-04-20 21:11:38,719 [INFO]   ✅ Done in 38.0s | Total: 61.1min | ETA: 29min
+2026-04-20 21:11:39,220 [INFO] 
+[87/132] Processing (35.0, 11.0)...
+2026-04-20 21:11:41,566 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:12:16,804 [INFO]   Train: RMSE=0.0257 | R²=0.8105
+2026-04-20 21:12:16,869 [INFO]   ✅ Done in 37.6s | Total: 61.8min | ETA: 28min
+2026-04-20 21:12:17,370 [INFO] 
+[88/132] Processing (35.0, 11.5)...
+2026-04-20 21:12:19,675 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:12:54,480 [INFO]   Train: RMSE=0.0203 | R²=0.8953
+2026-04-20 21:12:54,545 [INFO]   ✅ Done in 37.2s | Total: 62.4min | ETA: 27min
+2026-04-20 21:12:55,046 [INFO] 
+[89/132] Processing (35.5, 7.5)...
+2026-04-20 21:12:57,321 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:13:32,908 [INFO]   Train: RMSE=0.0242 | R²=0.8684
+2026-04-20 21:13:32,982 [INFO]   ✅ Done in 37.9s | Total: 63.0min | ETA: 27min
+2026-04-20 21:13:33,483 [INFO] 
+[90/132] Processing (35.5, 8.0)...
+2026-04-20 21:13:36,036 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:14:15,434 [INFO]   Train: RMSE=0.0321 | R²=0.7473
+2026-04-20 21:14:15,510 [INFO]   ✅ Done in 42.0s | Total: 63.8min | ETA: 29min
+2026-04-20 21:14:16,011 [INFO] 
+[91/132] Processing (35.5, 8.5)...
+2026-04-20 21:14:18,354 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:14:59,755 [INFO]   Train: RMSE=0.0247 | R²=0.8810
+2026-04-20 21:14:59,822 [INFO]   ✅ Done in 43.8s | Total: 64.5min | ETA: 30min
+2026-04-20 21:15:00,323 [INFO] 
+[92/132] Processing (35.5, 9.0)...
+2026-04-20 21:15:02,759 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:15:43,832 [INFO]   Train: RMSE=0.0213 | R²=0.8941
+2026-04-20 21:15:43,898 [INFO]   ✅ Done in 43.6s | Total: 65.2min | ETA: 29min
+2026-04-20 21:15:44,399 [INFO] 
+[93/132] Processing (35.5, 9.5)...
+2026-04-20 21:15:46,610 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:16:26,278 [INFO]   Train: RMSE=0.0209 | R²=0.9180
+2026-04-20 21:16:26,349 [INFO]   ✅ Done in 41.9s | Total: 65.9min | ETA: 27min
+2026-04-20 21:16:26,850 [INFO] 
+[94/132] Processing (35.5, 10.0)...
+2026-04-20 21:16:29,064 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:17:05,177 [INFO]   Train: RMSE=0.0385 | R²=0.5852
+2026-04-20 21:17:05,237 [INFO]   ✅ Done in 38.4s | Total: 66.6min | ETA: 24min
+2026-04-20 21:17:05,738 [INFO] 
+[95/132] Processing (35.5, 10.5)...
+2026-04-20 21:17:08,033 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:17:44,495 [INFO]   Train: RMSE=0.0169 | R²=0.9259
+2026-04-20 21:17:44,553 [INFO]   ✅ Done in 38.8s | Total: 67.2min | ETA: 24min
+2026-04-20 21:17:45,055 [INFO] 
+[96/132] Processing (35.5, 11.0)...
+2026-04-20 21:17:47,318 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:18:24,998 [INFO]   Train: RMSE=0.0289 | R²=0.7525
+2026-04-20 21:18:25,067 [INFO]   ✅ Done in 40.0s | Total: 67.9min | ETA: 24min
+2026-04-20 21:18:25,567 [INFO] 
+[97/132] Processing (35.5, 11.5)...
+2026-04-20 21:18:27,812 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:19:03,194 [INFO]   Train: RMSE=0.0248 | R²=0.8788
+2026-04-20 21:19:03,257 [INFO]   ✅ Done in 37.7s | Total: 68.5min | ETA: 22min
+2026-04-20 21:19:03,758 [INFO] 
+[98/132] Processing (36.0, 7.5)...
+2026-04-20 21:19:06,004 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:19:42,281 [INFO]   Train: RMSE=0.0299 | R²=0.8990
+2026-04-20 21:19:42,336 [INFO]   ✅ Done in 38.6s | Total: 69.2min | ETA: 22min
+2026-04-20 21:19:42,837 [INFO] 
+[99/132] Processing (36.0, 8.0)...
+2026-04-20 21:19:45,067 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:20:20,863 [INFO]   Train: RMSE=0.0262 | R²=0.8359
+2026-04-20 21:20:20,919 [INFO]   ✅ Done in 38.1s | Total: 69.8min | ETA: 21min
+2026-04-20 21:20:21,420 [INFO] 
+[100/132] Processing (36.0, 8.5)...
+2026-04-20 21:20:23,836 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:20:59,043 [INFO]   Train: RMSE=0.0226 | R²=0.9036
+2026-04-20 21:20:59,095 [INFO]   ✅ Done in 37.7s | Total: 70.5min | ETA: 20min
+2026-04-20 21:20:59,596 [INFO] 
+[101/132] Processing (36.0, 9.0)...
+2026-04-20 21:21:01,843 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:21:40,107 [INFO]   Train: RMSE=0.0231 | R²=0.9148
+2026-04-20 21:21:40,175 [INFO]   ✅ Done in 40.6s | Total: 71.2min | ETA: 21min
+2026-04-20 21:21:40,675 [INFO] 
+[102/132] Processing (36.0, 9.5)...
+2026-04-20 21:21:42,821 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:22:20,879 [INFO]   Train: RMSE=0.0182 | R²=0.9405
+2026-04-20 21:22:20,942 [INFO]   ✅ Done in 40.3s | Total: 71.8min | ETA: 20min
+2026-04-20 21:22:21,443 [INFO] 
+[103/132] Processing (36.0, 10.0)...
+2026-04-20 21:22:23,670 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:22:58,942 [INFO]   Train: RMSE=0.0348 | R²=0.8553
+2026-04-20 21:22:59,013 [INFO]   ✅ Done in 37.6s | Total: 72.5min | ETA: 18min
+2026-04-20 21:22:59,514 [INFO] 
+[104/132] Processing (36.0, 10.5)...
+2026-04-20 21:23:01,866 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:23:38,091 [INFO]   Train: RMSE=0.0291 | R²=0.8290
+2026-04-20 21:23:38,161 [INFO]   ✅ Done in 38.6s | Total: 73.1min | ETA: 18min
+2026-04-20 21:23:38,662 [INFO] 
+[105/132] Processing (36.0, 11.0)...
+2026-04-20 21:23:40,964 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:24:17,892 [INFO]   Train: RMSE=0.0238 | R²=0.9113
+2026-04-20 21:24:17,955 [INFO]   ✅ Done in 39.3s | Total: 73.8min | ETA: 18min
+2026-04-20 21:24:18,456 [INFO] 
+[106/132] Processing (36.0, 11.5)...
+2026-04-20 21:24:20,746 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:24:56,514 [INFO]   Train: RMSE=0.0205 | R²=0.9217
+2026-04-20 21:24:56,572 [INFO]   ✅ Done in 38.1s | Total: 74.4min | ETA: 17min
+2026-04-20 21:24:57,073 [INFO] 
+[107/132] Processing (36.5, 7.5)...
+2026-04-20 21:24:59,346 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:25:34,264 [INFO]   Train: RMSE=0.0178 | R²=0.9494
+2026-04-20 21:25:34,322 [INFO]   ✅ Done in 37.2s | Total: 75.1min | ETA: 16min
+2026-04-20 21:25:34,823 [INFO] 
+[108/132] Processing (36.5, 8.0)...
+2026-04-20 21:25:37,044 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:26:13,055 [INFO]   Train: RMSE=0.0189 | R²=0.9379
+2026-04-20 21:26:13,123 [INFO]   ✅ Done in 38.3s | Total: 75.7min | ETA: 15min
+2026-04-20 21:26:13,624 [INFO] 
+[109/132] Processing (36.5, 8.5)...
+2026-04-20 21:26:15,996 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:26:51,963 [INFO]   Train: RMSE=0.0244 | R²=0.9002
+2026-04-20 21:26:52,019 [INFO]   ✅ Done in 38.4s | Total: 76.4min | ETA: 15min
+2026-04-20 21:26:52,520 [INFO] 
+[110/132] Processing (36.5, 9.0)...
+2026-04-20 21:26:54,830 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:27:29,764 [INFO]   Train: RMSE=0.0214 | R²=0.9185
+2026-04-20 21:27:29,826 [INFO]   ✅ Done in 37.3s | Total: 77.0min | ETA: 14min
+2026-04-20 21:27:30,327 [INFO] 
+[111/132] Processing (36.5, 9.5)...
+2026-04-20 21:27:32,629 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:28:08,488 [INFO]   Train: RMSE=0.0232 | R²=0.9068
+2026-04-20 21:28:08,542 [INFO]   ✅ Done in 38.2s | Total: 77.6min | ETA: 13min
+2026-04-20 21:28:09,043 [INFO] 
+[112/132] Processing (36.5, 10.0)...
+2026-04-20 21:28:11,335 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:28:48,579 [INFO]   Train: RMSE=0.0191 | R²=0.9479
+2026-04-20 21:28:48,635 [INFO]   ✅ Done in 39.6s | Total: 78.3min | ETA: 13min
+2026-04-20 21:28:49,136 [INFO] 
+[113/132] Processing (36.5, 10.5)...
+2026-04-20 21:28:51,509 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:29:27,640 [INFO]   Train: RMSE=0.0197 | R²=0.9427
+2026-04-20 21:29:27,718 [INFO]   ✅ Done in 38.6s | Total: 79.0min | ETA: 12min
+2026-04-20 21:29:28,219 [INFO] 
+[114/132] Processing (36.5, 11.0)...
+2026-04-20 21:29:30,423 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:30:06,962 [INFO]   Train: RMSE=0.0225 | R²=0.9230
+2026-04-20 21:30:07,026 [INFO]   ✅ Done in 38.8s | Total: 79.6min | ETA: 12min
+2026-04-20 21:30:07,527 [INFO] 
+[115/132] Processing (36.5, 11.5)...
+2026-04-20 21:30:09,747 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:30:45,926 [INFO]   Train: RMSE=0.0304 | R²=0.8191
+2026-04-20 21:30:45,997 [INFO]   ✅ Done in 38.5s | Total: 80.3min | ETA: 11min
+2026-04-20 21:30:46,498 [INFO] 
+[116/132] Processing (37.0, 7.5)...
+2026-04-20 21:30:48,914 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:31:25,814 [INFO]   Train: RMSE=0.0357 | R²=0.8900
+2026-04-20 21:31:25,882 [INFO]   ✅ Done in 39.4s | Total: 80.9min | ETA: 11min
+2026-04-20 21:31:26,383 [INFO] 
+[117/132] Processing (37.0, 8.0)...
+2026-04-20 21:31:28,858 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:32:03,860 [INFO]   Train: RMSE=0.0249 | R²=0.9164
+2026-04-20 21:32:03,918 [INFO]   ✅ Done in 37.5s | Total: 81.6min | ETA: 9min
+2026-04-20 21:32:04,418 [INFO] 
+[118/132] Processing (37.0, 8.5)...
+2026-04-20 21:32:06,584 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:32:41,208 [INFO]   Train: RMSE=0.0187 | R²=0.9551
+2026-04-20 21:32:41,266 [INFO]   ✅ Done in 36.8s | Total: 82.2min | ETA: 9min
+2026-04-20 21:32:41,766 [INFO] 
+[119/132] Processing (37.0, 9.0)...
+2026-04-20 21:32:43,993 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:33:23,212 [INFO]   Train: RMSE=0.0188 | R²=0.9491
+2026-04-20 21:33:23,289 [INFO]   ✅ Done in 41.5s | Total: 82.9min | ETA: 9min
+2026-04-20 21:33:23,790 [INFO] 
+[120/132] Processing (37.0, 9.5)...
+2026-04-20 21:33:26,069 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:34:07,561 [INFO]   Train: RMSE=0.0477 | R²=0.7088
+2026-04-20 21:34:07,624 [INFO]   ✅ Done in 43.8s | Total: 83.6min | ETA: 9min
+2026-04-20 21:34:08,125 [INFO] 
+[121/132] Processing (37.0, 10.0)...
+2026-04-20 21:34:10,372 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:34:51,336 [INFO]   Train: RMSE=0.0232 | R²=0.9210
+2026-04-20 21:34:51,397 [INFO]   ✅ Done in 43.3s | Total: 84.3min | ETA: 8min
+2026-04-20 21:34:51,898 [INFO] 
+[122/132] Processing (37.0, 10.5)...
+2026-04-20 21:34:54,097 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:35:36,047 [INFO]   Train: RMSE=0.0243 | R²=0.9226
+2026-04-20 21:35:36,106 [INFO]   ✅ Done in 44.2s | Total: 85.1min | ETA: 7min
+2026-04-20 21:35:36,607 [INFO] 
+[123/132] Processing (37.0, 11.0)...
+2026-04-20 21:35:38,823 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:36:19,814 [INFO]   Train: RMSE=0.0224 | R²=0.9324
+2026-04-20 21:36:19,879 [INFO]   ✅ Done in 43.3s | Total: 85.8min | ETA: 6min
+2026-04-20 21:36:20,380 [INFO] 
+[124/132] Processing (37.0, 11.5)...
+2026-04-20 21:36:22,713 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:37:03,536 [INFO]   Train: RMSE=0.0269 | R²=0.8917
+2026-04-20 21:37:03,601 [INFO]   ✅ Done in 43.2s | Total: 86.6min | ETA: 6min
+2026-04-20 21:37:04,102 [INFO] 
+[125/132] Processing (37.5, 7.5)...
+2026-04-20 21:37:06,658 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:37:47,666 [INFO]   Train: RMSE=0.0260 | R²=0.9202
+2026-04-20 21:37:47,724 [INFO]   ✅ Done in 43.6s | Total: 87.3min | ETA: 5min
+2026-04-20 21:37:48,225 [INFO] 
+[126/132] Processing (37.5, 8.0)...
+2026-04-20 21:37:50,524 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:38:31,650 [INFO]   Train: RMSE=0.0259 | R²=0.9266
+2026-04-20 21:38:31,704 [INFO]   ✅ Done in 43.5s | Total: 88.0min | ETA: 4min
+2026-04-20 21:38:32,206 [INFO] 
+[127/132] Processing (37.5, 8.5)...
+2026-04-20 21:38:34,478 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:39:15,624 [INFO]   Train: RMSE=0.0283 | R²=0.8874
+2026-04-20 21:39:15,685 [INFO]   ✅ Done in 43.5s | Total: 88.8min | ETA: 4min
+2026-04-20 21:39:16,186 [INFO] 
+[128/132] Processing (37.5, 9.0)...
+2026-04-20 21:39:18,443 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:40:00,181 [INFO]   Train: RMSE=0.0202 | R²=0.9540
+2026-04-20 21:40:00,250 [INFO]   ✅ Done in 44.1s | Total: 89.5min | ETA: 3min
+2026-04-20 21:40:00,751 [INFO] 
+[129/132] Processing (37.5, 9.5)...
+2026-04-20 21:40:03,259 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:40:43,991 [INFO]   Train: RMSE=0.0260 | R²=0.9172
+2026-04-20 21:40:44,055 [INFO]   ✅ Done in 43.3s | Total: 90.2min | ETA: 2min
+2026-04-20 21:40:44,556 [INFO] 
+[130/132] Processing (37.5, 10.0)...
+2026-04-20 21:40:46,728 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:41:25,411 [INFO]   Train: RMSE=0.0210 | R²=0.9477
+2026-04-20 21:41:25,473 [INFO]   ✅ Done in 40.9s | Total: 90.9min | ETA: 1min
+2026-04-20 21:41:25,974 [INFO] 
+[131/132] Processing (37.5, 10.5)...
+2026-04-20 21:41:28,103 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:42:03,696 [INFO]   Train: RMSE=0.0178 | R²=0.9646
+2026-04-20 21:42:03,751 [INFO]   ✅ Done in 37.8s | Total: 91.6min | ETA: 1min
+2026-04-20 21:42:04,252 [INFO] 
+[132/132] Processing (37.5, 11.0)...
+2026-04-20 21:42:06,490 [INFO]   Data: 258 obs | source=synthetic
+2026-04-20 21:42:41,814 [INFO]   Train: RMSE=0.0154 | R²=0.9702
+2026-04-20 21:42:41,869 [INFO]   ✅ Done in 37.6s | Total: 92.2min | ETA: 0min
+2026-04-20 21:42:42,370 [INFO] 
+============================================================
+2026-04-20 21:42:42,371 [INFO]   PRE-TRAINING COMPLETE
+2026-04-20 21:42:42,372 [INFO]   Total points  : 132
+2026-04-20 21:42:42,373 [INFO]   Successful    : 132
+2026-04-20 21:42:42,374 [INFO]   Failed        : 0
+2026-04-20 21:42:42,375 [INFO]   Total time    : 92.2 minutes
+2026-04-20 21:42:42,376 [INFO]   Registry      : C:/Users/PC/agrismart_tunisie\model_registry
+2026-04-20 21:42:42,376 [INFO]   Index file    : C:/Users/PC/agrismart_tunisie\model_registry\index.json
+2026-04-20 21:42:42,377 [INFO] ============================================================
+2026-04-20 21:42:42,379 [INFO] 
+  Average RMSE : 0.0263
+2026-04-20 21:42:42,380 [INFO]   Average R²   : 0.6777
+2026-04-20 21:42:42,381 [INFO] 
+  ✅ Ready for production!
+  Run: streamlit run streamlit_production.py
